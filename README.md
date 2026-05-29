@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Hi, I'm Ishita Maity
 
-<!--
-**Ishita2098/Ishita2098** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Engineer | ML & Data Analytics Enthusiast
 
-Here are some ideas to get you started:
+🎓 B.Tech Student  
+💻 Interested in Software Development, Machine Learning, and NLP  
+📚 Currently learning SQL, Power BI, and AI technologies  
+🚀 Passionate about continuous learning and building projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+- 🌱 Currently improving my programming and development skills
+- 🤖 Exploring Machine Learning and AI
+- 📊 Learning Data Analytics and Power BI
+- 💡 Interested in building real-world projects
+
+---
+
+## 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python)
+![SQL](https://img.shields.io/badge/SQL-black?style=for-the-badge&logo=mysql)
+
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: Add your LinkedIn link
