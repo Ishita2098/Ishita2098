@@ -22,10 +22,21 @@
 
 ![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python)
 ![SQL](https://img.shields.io/badge/SQL-black?style=for-the-badge&logo=mysql)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=raspberry-pi&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
+---
+## 🚀 Projects
+
+- Smart Traffic Management System  
+  IoT-based congestion detection and real-time traffic optimization.
+
+- Disaster Management Rover  
+  Autonomous rover for disaster response and risk mitigation.
 
 ---
 
 ## 📫 Connect With Me
 
-- LinkedIn: Add your LinkedIn link
+- LinkedIn: www.linkedin.com/in/ishita-maity-695142301
