@@ -39,4 +39,5 @@
 
 ## 📫 Connect With Me
 
-- LinkedIn: www.linkedin.com/in/ishita-maity-695142301
+- LinkedIn:www.linkedin.com/in/ishita-maity-695142301
+-Gmail:ishitamaity18@gmail.com
